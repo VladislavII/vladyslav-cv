@@ -1,0 +1,12 @@
+services:
+  checkchik:
+    build: .
+    container_name: checkchik
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+      CONFIG_DIR: /app/config
+    volumes:
+      - ./data:/app/data        # SQLite (bot.db) и логи (logs/)
+      - ./config:/app/config    # buttons.yaml, rules.yaml, images/ — правки без пересборки

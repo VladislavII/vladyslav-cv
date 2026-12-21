@@ -1,0 +1,31 @@
+# Сообщение, которое бот checkchik добавляет под каждым постом канала в группе обсуждения.
+# Файл перечитывается при каждом новом посте — перезапуск не нужен.
+#
+# title — текст над кнопками (если есть картинка — подпись к ней, до 1024 символов).
+#         Можно HTML: <b>жирный</b>, <i>курсив</i>, <a href="https://...">ссылка</a>.
+# image — необязательно. Картинка над кнопками. Варианты:
+#           image: "images/banner.jpg"            — файл в папке config/ (jpg, jpeg, png, webp)
+#           image: "https://example.com/pic.jpg"  — прямая ссылка на картинку
+#           image: "AgACAgIAAxkBAAI..."           — file_id картинки, уже загруженной в Telegram
+#         Удалите строку или оставьте пустой — будет просто текст.
+# rows  — ряды кнопок. Каждый ряд — список кнопок (text + url), в ряду 1–3 кнопки.
+#         url должен начинаться с https://, http:// или tg://
+
+title: "Важные ссылки 👇"
+
+# image: "images/banner.jpg"
+
+rows:
+  # Ряд 1: соцсети
+  - - text: "📸 Instagram"
+      url: "https://instagram.com/your_account"
+    - text: "▶️ YouTube"
+      url: "https://youtube.com/@your_channel"
+    - text: "🎵 TikTok"
+      url: "https://tiktok.com/@your_account"
+  # Ряд 2: правила
+  - - text: "📜 Правила чата"
+      url: "https://telegra.ph/Pravila-chata-01-01"
+  # Ряд 3: связь
+  - - text: "✉️ Написать админу"
+      url: "https://t.me/your_username"

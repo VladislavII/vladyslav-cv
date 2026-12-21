@@ -1,0 +1,11 @@
+[project]
+name = "checkchik"
+version = "1.0.0"
+description = "checkchik — Telegram-бот для группы обсуждения канала: кнопки под постами и модерация"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
